@@ -3,12 +3,6 @@ name: Build with Maven
 
 # trigger build master branch *should* support Java 21 and above
 on:
-  push:
-    branches:
-      - master
-  pull_request:
-    branches:
-      - master
   workflow_dispatch:
 
 permissions: read-all
