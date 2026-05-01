@@ -1,7 +1,5 @@
 on:
   workflow_dispatch:
-  push:
-    branches: [master]
 
 name: "Update Transifex on Push"
 

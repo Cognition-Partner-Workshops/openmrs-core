@@ -3,18 +3,6 @@ name: Build with Maven
 
 # trigger build on branches that support Java 8
 on:
-  push:
-    branches:
-      - 2.0.x
-      - 2.1.x
-      - 2.2.x
-      - 2.3.x
-  pull_request:
-    branches:
-      - 2.0.x
-      - 2.1.x
-      - 2.2.x
-      - 2.3.x
   workflow_dispatch:
 
 jobs:
